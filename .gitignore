@@ -1,0 +1,22 @@
+# Virtual environment
+speed_env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Output files
+speed_estimated_output.mp4
+
+# Large model files (uncomment if you want to download yolov8s.pt separately)
+# yolov8s.pt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
